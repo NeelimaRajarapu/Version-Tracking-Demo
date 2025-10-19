@@ -1,0 +1,1 @@
+# Snowflake migrations via schemachange

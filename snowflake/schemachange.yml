@@ -1,0 +1,11 @@
+config-version: 1
+root-folder: migrations
+modules-folder: migrations
+change-history-table: CHANGE_HISTORY
+snowflake-account: ${SNOWFLAKE_ACCOUNT}
+snowflake-user: ${SNOWFLAKE_USER}
+snowflake-role: ${SNOWFLAKE_ROLE}
+snowflake-warehouse: ${SNOWFLAKE_WAREHOUSE}
+snowflake-database: ${SNOWFLAKE_DATABASE}
+snowflake-schema: ${SNOWFLAKE_SCHEMA}
+snowflake-password: ${SNOWFLAKE_PASSWORD}

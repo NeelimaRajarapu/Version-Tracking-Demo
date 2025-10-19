@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook xmlns:user="http://www.tableausoftware.com/user" version="10.5">
+  <document-format-change-history/>
+  <preferences/>
+  <datasources/>
+  <worksheets>
+    <worksheet name="Sales Demo">
+      <table/>
+    </worksheet>
+  </worksheets>
+</workbook>

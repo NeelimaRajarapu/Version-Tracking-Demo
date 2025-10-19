@@ -1,0 +1,1 @@
+ALTER TABLE dbo.customers ADD total_spend DECIMAL(18,2) CONSTRAINT DF_customers_total_spend DEFAULT (0);
